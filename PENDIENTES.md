@@ -616,3 +616,13 @@ _(sin tareas nuevas — las tareas de ejecución existentes siguen pendientes de
 - [ ] [codigo] Correr controles ANTES de cualquier corrida de interés: placebo pareado en longitud y saboteador (`psa/controls.py`). Criterio de paso: φ del placebo NO excluye cero. Si falla, el instrumento está descalibrado — detener y reportar ese hecho como entregable. Origen: sesión 2026-09-06. Entregable: output de controles en `results/controls.md`.
 
 - [ ] [codigo] Corrida piloto completa con Runner real, controles pasados y configuraciones del diseño fraccionado. Entregable: `results/report.md`. Si los controles fallan en el paso anterior, este paso no se ejecuta — el entregable es la evidencia del fallo. Origen: sesión 2026-09-06.
+
+---
+
+## [2026-12-03] Triage
+
+> Fuentes: inbox vacío. omna-brain: AUTH_HEADER_REJECTED (no disponible). MCP grabaciones: ECONNRESET. Sin sesiones diurnas en inbox.
+>
+> Las 3 tareas de ejecución (piloto de banda, controles, corrida piloto) siguen bloqueadas por las 6 decisiones pendientes de Joel (API budget en CLAUDE.md, nombre PSA vs PCS, modelo/semillas/k/repeticiones, 4 campos del pre-registro). **69ª noche consecutiva sin desbloqueo.** Sin tareas nuevas esta noche.
+
+_(sin tareas nuevas)_
