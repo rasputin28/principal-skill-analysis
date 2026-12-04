@@ -626,3 +626,13 @@ _(sin tareas nuevas — las tareas de ejecución existentes siguen pendientes de
 > Las 3 tareas de ejecución (piloto de banda, controles, corrida piloto) siguen bloqueadas por las 6 decisiones pendientes de Joel (API budget en CLAUDE.md, nombre PSA vs PCS, modelo/semillas/k/repeticiones, 4 campos del pre-registro). **69ª noche consecutiva sin desbloqueo.** Sin tareas nuevas esta noche.
 
 _(sin tareas nuevas)_
+
+---
+
+## [2026-12-04] Triage
+
+> Fuentes: inbox vacío. omna-brain: AUTH_HEADER_REJECTED (13ª noche consecutiva). MCP Meetings: error de permisos del sign-in (lacks user:projects:read — no es ECONNRESET transitorio; Claude Code no tiene este permiso). Sin sesiones diurnas en inbox.
+>
+> Las 3 tareas de ejecución (piloto de banda, controles, corrida piloto) siguen bloqueadas por las 6 decisiones pendientes de Joel. **70ª noche consecutiva sin desbloqueo.** Sin tareas nuevas esta noche.
+
+_(sin tareas nuevas)_
