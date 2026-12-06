@@ -636,3 +636,13 @@ _(sin tareas nuevas)_
 > Las 3 tareas de ejecución (piloto de banda, controles, corrida piloto) siguen bloqueadas por las 6 decisiones pendientes de Joel. **70ª noche consecutiva sin desbloqueo.** Sin tareas nuevas esta noche.
 
 _(sin tareas nuevas)_
+
+---
+
+## [2026-12-06] Triage
+
+> Fuentes: inbox vacío. omna-brain: AUTH_HEADER_REJECTED (14ª noche consecutiva). MCP Meetings: sin permiso `user:projects:read` (no es transitorio). Sin sesiones diurnas en inbox.
+>
+> Las 3 tareas de ejecución (piloto de banda, controles, corrida piloto) siguen bloqueadas por las 6 decisiones pendientes de Joel. **72ª noche consecutiva sin desbloqueo.** Sin tareas nuevas esta noche.
+
+_(sin tareas nuevas)_
