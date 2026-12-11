@@ -1,16 +1,16 @@
-# AVANCES — PSA — noche 2026-12-10
+# AVANCES — PSA — noche 2026-12-11
 
 ## Hecho
 
 ### Wiki y PENDIENTES actualizados
-- `PENDIENTES.md`: entrada de triage 2026-12-10 ya incluida (contador a 76ª noche).
-- `wiki/INDEX.md`: fecha y contador de bloqueo actualizados a 2026-12-10 / 76ª noche.
+- `wiki/INDEX.md`: fecha y contador de bloqueo actualizados a 2026-12-11 / 77ª noche.
+- `PENDIENTES.md`: entrada de triage 2026-12-11 ya incluida al momento de sesión.
 
 ---
 
 ## Atascado / Fallas
 
-### Noche sin producción nueva (76ª consecutiva sin desbloqueo)
+### Noche sin producción nueva (77ª consecutiva sin desbloqueo)
 
 Las 3 tareas de código siguen bloqueadas. Diagnóstico sin cambio:
 
@@ -20,11 +20,11 @@ Las 3 tareas de código siguen bloqueadas. Diagnóstico sin cambio:
 | Corrida de controles | Pre-registro: 2 campos sin llenar (model + seeds) | Entorno SWE-bench no configurado |
 | Corrida piloto completa | Bloqueada por las dos anteriores | — |
 
-omna-os: AUTH_HEADER_REJECTED (18ª noche consecutiva). MCP Meetings: no disponible. Inbox vacío.
+omna-brain: AUTH_HEADER_REJECTED (19ª noche consecutiva). MCP Meetings: no disponible. omna-os: sin documentos relevantes para PSA. Inbox vacío.
 
 ---
 
-## Decisiones pendientes (para Joel) — 76ª noche sin respuesta
+## Decisiones pendientes (para Joel) — 77ª noche sin respuesta
 
 Sin estas resoluciones el sistema NOCHE no puede avanzar:
 
@@ -56,4 +56,4 @@ Y el nombre:
 | Runner real | `psa/runner/claude_code.py` | listo, 18 tests verdes |
 | Suite completa | `tests/` | 96 passed (verificado 2026-09-29) |
 | Pre-registro piloto | `preregistration/run-0-pilot.md` | borrador — 4 campos abiertos |
-| Wiki PSA | `wiki/INDEX.md` | actualizada 2026-12-10 |
+| Wiki PSA | `wiki/INDEX.md` | actualizada 2026-12-11 |
