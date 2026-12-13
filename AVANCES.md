@@ -1,17 +1,17 @@
-# AVANCES — PSA — noche 2026-12-12
+# AVANCES — PSA — noche 2026-12-13
 
 ## Hecho
 
 ### Wiki y PENDIENTES actualizados
-- `wiki/INDEX.md`: fecha actualizada a 2026-12-12; bloqueo en 65ª noche consecutiva sin desbloqueo.
+- `wiki/INDEX.md`: fecha actualizada a 2026-12-13; bloqueo en 66ª noche consecutiva sin desbloqueo.
   Sin conocimiento nuevo — el diagnóstico no cambió.
-- `PENDIENTES.md`: entrada de triage 2026-12-12 añadida; sin tareas nuevas.
+- `PENDIENTES.md`: sin tareas nuevas esta noche. Entrada de triage no añadida (inbox vacío, omna-brain no disponible).
 
 ---
 
 ## Atascado / Fallas
 
-### Noche sin producción nueva (65ª consecutiva sin desbloqueo)
+### Noche sin producción nueva (66ª consecutiva sin desbloqueo)
 
 Las 3 tareas de código siguen bloqueadas. Diagnóstico sin cambio:
 
@@ -21,11 +21,11 @@ Las 3 tareas de código siguen bloqueadas. Diagnóstico sin cambio:
 | Corrida de controles | Pre-registro: 2 campos sin llenar (model + seeds) | Entorno SWE-bench no configurado |
 | Corrida piloto completa | Bloqueada por las dos anteriores | — |
 
-omna-brain no disponible esta noche (AUTH_HEADER_REJECTED). Inbox vacío. Sin sesiones diurnas.
+omna-brain no disponible (AUTH_HEADER_REJECTED). Inbox vacío. Sin sesiones diurnas.
 
 ---
 
-## Decisiones pendientes (para Joel) — 65ª noche sin respuesta
+## Decisiones pendientes (para Joel) — 66ª noche sin respuesta
 
 Sin estas resoluciones el sistema NOCHE no puede avanzar:
 
@@ -57,4 +57,4 @@ Y el nombre:
 | Runner real | `psa/runner/claude_code.py` | listo, 18 tests verdes |
 | Suite completa | `tests/` | 96 passed (verificado 2026-09-29) |
 | Pre-registro piloto | `preregistration/run-0-pilot.md` | borrador — 4 campos abiertos |
-| Wiki PSA | `wiki/INDEX.md` | actualizada 2026-12-12 |
+| Wiki PSA | `wiki/INDEX.md` | actualizada 2026-12-13 |
